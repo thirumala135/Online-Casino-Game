@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url("images/casino-background.jpg");
+    background-size: cover;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+h1{
+    color: goldenrod;
+    margin-top: 20px;
+}
+
+p{
+    margin-top: 20px;
+}
+
+#message-el{
+    font-style: italic;
+}
+
+button{
+    border-radius: 9px;
+    background-color: goldenrod;
+    border: none;
+    width: 400px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #016f32;
+    padding: 3px 55px;
+    margin-top: 20px;
+}
+
+#new-card:hover{
+    color: black;
+}
+
+button:hover{
+    border: 3px solid black;
+    cursor: pointer;
+    color: blue;
+}
